@@ -1,0 +1,4 @@
+# No Dependabot-supported manifest in this Argo CD bootstrap repository.
+# Renovate tracks the pinned Argo CD install manifest URL instead.
+version: 2
+updates: []
