@@ -10,7 +10,7 @@ labels:
 resources:
 - base/argocd-namespace.yaml
 - base/argocd-redis-secret.yaml
-- https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.3/manifests/install.yaml
+- https://raw.githubusercontent.com/argoproj/argo-cd/v3.6.7/manifests/install.yaml
 - base/argocd-ingress.yaml
 - base/argocd-homelab-project.yaml
 - base/argocd-secret.yaml
